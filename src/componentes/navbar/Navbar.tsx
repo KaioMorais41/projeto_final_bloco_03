@@ -10,7 +10,7 @@ function Navbar() {
         </Link>
 
         <div className="flex gap-4">
-          <Link to="/home" className=" rounded-xl
+          <Link to="/home" className="rounded-xl
                 bg-gradient-to-r
                 from-cyan-500
                 to-violet-500
@@ -23,6 +23,21 @@ function Navbar() {
                 transition-all
                 duration-300">
             Home
+          </Link>
+
+          <Link to="/produtos" className="rounded-xl
+                bg-gradient-to-r
+                from-cyan-500
+                to-violet-500
+                text-white
+                font-semibold
+                py-3
+                px-6
+                shadow-lg
+                hover:scale-105
+                transition-all
+                duration-300">
+            Produtos
           </Link>
         </div>
 
